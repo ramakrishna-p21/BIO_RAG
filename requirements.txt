@@ -1,0 +1,13 @@
+torch
+sentence-transformers
+faiss-cpu
+pyserini
+tqdm
+numpy
+pydantic
+pyyaml
+lxml
+pdfplumber
+unstructured
+requests
+feedparser

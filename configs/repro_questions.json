@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ex1",
+    "question": "What is the core idea behind DeepVariant for variant calling?"
+  },
+  {
+    "id": "ex2",
+    "question": "What problem does scVI solve in single-cell RNA-seq analysis?"
+  },
+  {
+    "id": "ex3",
+    "question": "What is AlphaFold predicting, and what data does it use?"
+  }
+]
